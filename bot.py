@@ -7,7 +7,7 @@ CallbackQueryHandler, MessageHandler,
 filters, ContextTypes
 )
 
-TELEGRAM_TOKEN = “8637146979:AAHJJifuCJaxrQSTWCybRTGj8ZsHUI4Rgrk”
+TELEGRAM_TOKEN = "8637146979:AAHJJifuCJaxrQSTWCybRTGj8ZsHUI4Rgrk"
 APIFY_TOKEN    = “apify_api_a3naowcuiNl2xJV8dGwSTq6kghfLtp0wGd34”
 
 MAX_PRICE = 550
